@@ -6,13 +6,13 @@ We can either take a picture from our phone, or find a picture from our collecti
 
 <img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/881b9673-5240-4f6d-8637-71efdab5728c" />
 
-Clicking analyze the app interacts with the backend and with GEMINI.
+Clicking analyze the app interacts with the backend and with GEMINI. 
 <img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/d6ff546f-d89a-47c3-803e-750528281bb9" />
 
 After that, we get our results, that include a review of our food, calories, and nutrition breakdown of our food.
-<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/11bb6c84-b255-4141-8b95-8494adba9ef0" />
-<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/75aa528e-0458-4311-8876-82b403b68e24" />
-<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/23b69081-fe34-436d-8a51-467ce6f76f65" />
+<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/d10a0073-a9be-47b6-a41c-51b2d7f70da0" />
+<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/1d9afde7-9f0a-4ee3-8883-03f136f6e339" />
+<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/41c4b611-fd69-4927-a8d4-66eed8792103" />
 
 ## Features
 
