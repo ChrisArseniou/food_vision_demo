@@ -3,10 +3,11 @@
 FoodVision is a Flutter mobile app that analyzes pictures of food and provides estimated nutritional information such as calories, protein, carbs, and fats. It connects to an external Python backend powered by Google Gemini AI for image analysis.
 
 We can either take a picture from our phone, or find a picture from our collection.
-<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/ddbca113-6d45-425f-bb9b-6f89132bbe86" />
+
+<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/881b9673-5240-4f6d-8637-71efdab5728c" />
 
 Clicking analyze the app interacts with the backend and with GEMINI.
-<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/ce6d2470-76d5-487d-a867-746d184cceb1" />
+<img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/d6ff546f-d89a-47c3-803e-750528281bb9" />
 
 After that, we get our results, that include a review of our food, calories, and nutrition breakdown of our food.
 <img width="400" height="800" alt="initial" src="https://github.com/user-attachments/assets/11bb6c84-b255-4141-8b95-8494adba9ef0" />
